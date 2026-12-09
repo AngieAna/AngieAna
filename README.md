@@ -1,6 +1,6 @@
 ## Hi, I'm Ana 👋
 
-Junior web developer and intern at **Ingsoftware** 🇳🇴
+Junior web developer and intern at **Ingsoftware** 💼
 I'm learning to build websites and work with data – step by step, project by project. ✨
 
 ### 🛠️ Tools I use
